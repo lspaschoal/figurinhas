@@ -39,15 +39,4 @@ class AuthController extends Controller
         Auth::logout();
         return redirect()->route('login');
     }
-
-    // public function register() {}
-    // public function store_user() {}
-    // public function new_user_confirmation() {}
-    // public function forgot_password() {}
-    // public function send_reset_password_link() {}
-    // public function reset_password() {}
-    // public function reset_password_update() {}
-    // public function profile() {}
-    // public function change_password() {}
-    // public function delete_account() {}
 }
