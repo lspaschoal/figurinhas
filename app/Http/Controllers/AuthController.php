@@ -17,8 +17,12 @@ class AuthController extends Controller
     public function authenticate(Request $request): RedirectResponse
     {
         $credentials = $request->validate([
-            'login' => ['required', 'string'],
+            'login' => ['required'],
             'password' => ['required'],
+        ],
+        [
+            'login.required' => 'O nome de usuário é obrigatório.',
+            'password.required' => 'A senha é obrigatória.',
         ]);
 
         if (!Auth::attempt($credentials)) {
