@@ -16,7 +16,7 @@ class FigurinhaSeeder extends Seeder
          $figurinhas = [];
          
         //FWC
-        for ($i = 1; $i <= 19; $i++) {
+        for ($i = 1; $i <= 16; $i++) {
             $codigo = "FWC" . (($i < 10) ? "0" . $i : $i);
             $figurinhas[] = [
                 'codigo_selecao' => 'FWC',
