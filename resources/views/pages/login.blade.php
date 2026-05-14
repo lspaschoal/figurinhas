@@ -6,7 +6,8 @@
         <div class="col-md-6 col-lg-4 mx-auto">
             <div class="card shadow-lg border-0 rounded-4">
                 <div class="card-body p-5">
-                    <h1 class="card-title text-center mb-4 fw-bold">Login</h1>
+                    <img src="{{ asset('assets/img/logo.png') }}" alt="Logotipo" class="img img-fluid">
+                    {{-- <h1 class="card-title text-center mb-4 fw-bold">Login</h1> --}}
 
                     @if ($errors->any())
                         <div class="alert alert-danger alert-dismissible fade show" role="alert">
@@ -45,7 +46,7 @@
                         </div>
 
                         <div class="mb-4">
-                            <label for="input_password" class="form-label fw-semibold">Senha</label>
+                            <label for="input_password" class="form-label fw-semibold ">Senha</label>
                             <input 
                                 type="password" 
                                 name="password" 

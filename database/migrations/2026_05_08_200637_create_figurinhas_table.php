@@ -13,9 +13,11 @@ return new class extends Migration
     {
         Schema::create('figurinhas', function (Blueprint $table) {
             $table->id();
+            $table->string('codigo_selecao',3);
             $table->string('codigo',5);
             $table->string('grupo', 1)->nullable();
             $table->string('selecao', 16);
+            $table->string('nome', 30);
         });
     }
 
